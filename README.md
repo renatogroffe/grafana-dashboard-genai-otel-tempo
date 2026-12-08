@@ -3,7 +3,7 @@ Dashboard do Grafana para acompanhamento de consumo de tokens (input, output) ut
 
 Referências:
 - Apache APISIX - The open-source API Gateway & AI Gateway: https://apisix.apache.org/
-- OpenTelemetry GenAI Semantic Conventions: 
+- OpenTelemetry GenAI Semantic Conventions: https://github.com/open-telemetry/semantic-conventions-genai
 - Demo que serviu de base para a implementação deste dashboard: https://github.com/renatogroffe/apisix-ai-gateway-foundry-google-otel_alloy-grafanacloud-dockercompose
 
 Exemplo de métricas coletadas com este dashboard:
